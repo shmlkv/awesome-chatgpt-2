@@ -216,6 +216,7 @@
 - [ShellGPT](https://github.com/TheR1D/shell_gpt) - Use ChatGPT from the command-line.
 - [chatGPT-shell-cli](https://github.com/0xacx/chatGPT-shell-cli) - Use ChatGPT from the command-line. Shell script.
 - [aifiles](https://github.com/jjuliano/aifiles) - Organize and manage your files using AI.
+- [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) - LLM-powered personal genome analysis toolkit with AI-generated insights across 17 categories.
 
 ## Bots
 
